@@ -1,0 +1,2 @@
+# URL propre des publications (Cloudflare Pages)
+/actualite/*  /article.html?slug=:splat  200

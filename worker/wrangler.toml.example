@@ -1,0 +1,30 @@
+# Copier en wrangler.toml puis ajuster.
+# Secrets à définir en ligne de commande (jamais dans ce fichier) :
+#   npx wrangler secret put SESSION_SECRET
+#   (générer une chaîne longue : openssl rand -base64 48)
+
+name = "edsvp-api"
+main = "src/index.ts"
+compatibility_date = "2024-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGIN = "https://edsvp-site.pages.dev"
+SITE_URL = "https://edsvp-site.pages.dev"
+CONTACT_SCHOOL_ID = "11111111-1111-1111-1111-111111111111"
+
+# Base D1 (créer avec : npx wrangler d1 create edsvp)
+[[d1_databases]]
+binding = "DB"
+database_name = "edsvp"
+database_id = "00000000-0000-0000-0000-000000000000" # remplacer par l'ID renvoyé par `wrangler d1 create edsvp`
+
+# Stockage des images (créer avec : npx wrangler r2 bucket create edsvp-media)
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "edsvp-media"
+
+# Optionnel : KV pour un rate limiting persistant sur /api/contact
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "<KV_NAMESPACE_ID>"

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" id="meta-description" content="Actualités de l'Ecole Diocésaine Saint Vincent de Paul.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" id="og-title" content="Actualité | EDSVP">
+  <meta property="og:description" id="og-description" content="">
+  <meta property="og:image" id="og-image" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" id="canonical" href="">
+  <title>Actualité | EDSVP</title>
+
+  <!--
+    Chemins en absolu : cette page est servie sous /actualite/<slug>,
+    une URL réécrite qui ne doit pas laisser le navigateur résoudre
+    les assets dans /actualite/ au lieu de la racine.
+  -->
+  <link href="/img/favicon.ico" rel="icon">
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/font-awesome-4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="article-page">
+
+  <nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="/index.html"><img src="/img/logo.png" alt="EDSVP" class="logo"></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText">
+      <span class="icon-bar"><i class="fa fa-bars fa-2x"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav ml-auto line">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="/galerie/">Notre Galerie</a></li>
+        <li class="nav-item"><a class="nav-link" href="/actualite.html">Actualités</a></li>
+        <li class="nav-item"><a class="nav-link" href="/admin.html">Se Connecter</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="preview-banner" class="preview-banner" hidden>
+    Aperçu — cette publication n’est pas encore visible par le public.
+  </div>
+
+  <section class="edsvp-article-section">
+    <div class="container">
+      <p id="article-state" class="article-state">Chargement de l’article…</p>
+
+      <article id="article" hidden>
+        <p class="article-back"><a href="/actualite.html">← Toutes les actualités</a></p>
+        <p id="article-category" class="article-category"></p>
+        <h1 id="article-title"></h1>
+        <p id="article-meta" class="article-meta"></p>
+        <img id="article-cover" class="article-cover" alt="" hidden>
+        <div id="article-content" class="article-body"></div>
+        <p id="article-footer" class="article-footer"></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="edsvp-news-section" id="related-section" hidden>
+    <div class="container">
+      <h2 class="heading-primary mb-4"><span>À lire aussi</span></h2>
+      <div class="edsvp-news-grid" id="article-related"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer-small">
+    <div class="container">
+      <p>Ecole Diocésaine Saint Vincent de Paul — Port-au-Prince, Haïti</p>
+    </div>
+  </footer>
+
+  <script src="/js/jquery-3.3.1.min.js"></script>
+  <script src="/js/popper.min.js"></script>
+  <script src="/js/bootstrap.min.js"></script>
+  <script type="module" src="/src/public/article.ts"></script>
+</body>
+</html>

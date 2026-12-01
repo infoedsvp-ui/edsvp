@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Remplacer le domaine ci-dessous par votre domaine final, ou supprimer cette
+# ligne si la route /sitemap.xml du Worker est configurée (voir docs/DEPLOYMENT.md).
+Sitemap: https://edsvp-site.pages.dev/sitemap.xml

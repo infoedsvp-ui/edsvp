@@ -1,0 +1,15 @@
+# Secrets
+.env
+web/.env
+worker/wrangler.toml
+worker/.dev.vars
+worker/admin.sql
+
+# Dépendances et builds
+node_modules/
+dist/
+.wrangler/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.vscode/

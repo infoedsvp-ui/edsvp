@@ -1,0 +1,219 @@
+/* Styles ajoutés au design d'origine (aucune modification du CSS existant). */
+
+.edsvp-news-section {
+  padding: 70px 0 30px;
+}
+
+.edsvp-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.edsvp-news-card {
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.edsvp-news-card__image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.edsvp-news-card__content {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.edsvp-news-card__date {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.edsvp-news-card h3 {
+  font-size: 20px;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.edsvp-news-card p:not(.edsvp-news-card__date) {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.edsvp-news-card__link {
+  margin-top: auto;
+  font-weight: 600;
+  color: #c0392b;
+}
+
+.edsvp-news-fallback {
+  color: #666;
+  font-style: italic;
+  padding: 15px 0;
+}
+
+#contact-form .alert {
+  margin: 15px 0 0;
+  padding: 12px 15px;
+  border-radius: 4px;
+}
+
+#contact-form .alert-success {
+  background: #e6f7ec;
+  color: #1d6b36;
+}
+
+#contact-form .alert-danger {
+  background: #fdeaea;
+  color: #a32626;
+}
+
+/* ---------- Filtres de la page actualités ---------- */
+.news-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 8px;
+}
+
+.news-filters input,
+.news-filters select {
+  min-width: 190px;
+  padding: 10px 12px;
+  border: 1px solid #d6dce2;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  color: #43515f;
+}
+
+.news-filters input[type="search"] { flex: 1; }
+
+.news-count {
+  color: #8b949c;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 6px 0 0;
+}
+
+.news-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+}
+
+.button.news-more {
+  display: inline-block;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  background: transparent;
+  border-radius: 4px;
+  padding: 12px 26px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.button.news-more:hover { background: #c0392b; color: #fff; }
+.button.news-more:disabled { opacity: .6; cursor: wait; }
+
+/* ---------- Page article ---------- */
+.article-page { background: #fff; }
+.edsvp-article-section { padding: 60px 0 40px; }
+
+.preview-banner {
+  background: #fff4dc;
+  color: #7a5600;
+  border-bottom: 1px solid #f0dfb4;
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.article-state { color: #777; padding: 30px 0; }
+.article-state a { color: #c0392b; font-weight: 600; }
+.article-back { margin-bottom: 22px; }
+.article-back a { color: #c0392b; font-weight: 600; }
+
+.article-category {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+.article-meta {
+  color: #8b949c;
+  font-size: 14px;
+  margin-bottom: 30px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eceff2;
+}
+
+.article-cover {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 32px;
+}
+
+.article-body {
+  max-width: 800px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #36404a;
+}
+.article-body p { margin-bottom: 22px; }
+.article-body h2 { font-size: 27px; margin: 36px 0 14px; }
+.article-body h3 { font-size: 22px; margin: 30px 0 12px; }
+.article-body ul,
+.article-body ol { padding-left: 26px; margin-bottom: 22px; }
+.article-body blockquote {
+  border-left: 4px solid #c0392b;
+  background: #faf7f6;
+  padding: 14px 20px;
+  margin: 24px 0;
+  color: #5d6873;
+}
+.article-body img { max-width: 100%; height: auto; border-radius: 5px; margin: 24px 0; }
+.article-body a { color: #c0392b; text-decoration: underline; }
+
+.article-footer {
+  margin-top: 45px;
+  padding-top: 18px;
+  border-top: 1px solid #eceff2;
+  color: #98a1a9;
+  font-size: 13px;
+}
+
+.site-footer-small {
+  background: #f7f8fa;
+  border-top: 1px solid #e8ebee;
+  padding: 26px 0;
+  margin-top: 50px;
+  color: #8b949c;
+  font-size: 13px;
+}
+.site-footer-small p { margin: 0; }
+
+@media (max-width: 600px) {
+  .news-filters input,
+  .news-filters select { min-width: 100%; }
+  .article-body { font-size: 16px; }
+}
